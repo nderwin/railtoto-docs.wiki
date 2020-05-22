@@ -1,1 +1,4 @@
-TODO
+[glossary]
+== Glossary
+
+BLOCK:: <<rot>> A length of track of defined limits, the use of which by trains and engines is governed by block signals, cab signals, or both.
