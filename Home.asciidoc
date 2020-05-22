@@ -1,5 +1,5 @@
 Welcome to the railtoto-docs wiki!
 
-link:../Glossary[Glossary]
+link:Glossary[Glossary]
 
-link:../Bibliography[Bibliography]
+link:Bibliography[Bibliography]
